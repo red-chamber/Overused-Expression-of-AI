@@ -12,7 +12,7 @@
 
 | 文件                                       | 内容                                                                 |
 | ---------------------------------------- | ------------------------------------------------------------------ |
-| [`banned-words.txt`](banned-words.txt)   | JSON 的纯文本版本                                                        |
+| [`banned-words.txt`](banned-words.txt)   | JSON 的纯文本版本 |
 | [`banned-words.json`](banned-words.json) | `categories[].words`：固定表达；`structural_patterns[].patterns`：句式与结构规则 |
 
 ## English
@@ -23,7 +23,7 @@ Most of these are high-frequency AI-specific patterns (phrases that virtually no
 
 Using this as a blocklist/banned-words list in your chatbot project will significantly improve the human-likeness of the generated text, making it sound much more natural and authentic.
 
-| File                                     | Contents                                                                                                                |
-| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| [`banned-words.txt`](banned-words.txt)   | The plain text version o                                                                                                |
-| [`banned-words.json`](banned-word `categories[].words`: fixed expressions. `structural_patterns[].patterns`: sentence templates and structural rules.  s.  s.  s`. |
+| file                                       | contents                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------ |
+| [`banned-words.txt`](banned-words.txt)   | The plain text version of JSON |
+| [`banned-words.json`](banned-words.json) | `categories[].words`: fixed expressions. `structural_patterns[].patterns`: sentence templates and structural rules. |
